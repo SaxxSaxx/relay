@@ -2,6 +2,8 @@
 listening · 4625 kHz
 
 ```
+2026-11-30T16:26Z  TX ▓▓ 39 35 2A 23
+2026-11-30T16:26Z  RX 720F :: ack
 2026-11-29T13:54Z  TX ▓▓ 38 2F 28 34 7A 3B 3C 2E 3F 28
 2026-11-29T13:54Z  RX CE3C :: ack
 2026-11-28T13:47Z  TX ▓▓ 28 3F 39 3F 33 2C 3F 3E
@@ -16,8 +18,6 @@ listening · 4625 kHz
 2026-11-24T15:27Z  RX CE5A :: ack
 2026-11-23T15:34Z  TX ▓▓ 39 35 2A 23
 2026-11-23T15:34Z  RX D913 :: ack
-2026-11-22T12:57Z  TX ▓▓ 3B 3D 3B 33 34
-2026-11-22T12:57Z  RX 8C1C :: ack
 ```
 
 <sub>it answers. that's all you need to know.</sub>
